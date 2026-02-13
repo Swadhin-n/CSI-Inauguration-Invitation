@@ -11,10 +11,10 @@ export default function Page() {
     <main className="text-white min-h-screen">
       {/* PAGE 1 - Non-scrollable, Fixed Height */}
       {step === 1 && (
-        <div className="fixed inset-0 flex flex-col items-center justify-start px-4 md:px-6 overflow-hidden py-8 md:py-10">
+        <div className="relative min-h-screen flex flex-col items-center justify-start px-4 md:px-6 overflow-y-auto lg:overflow-hidden py-8 md:py-10 lg:fixed lg:inset-0">
           {/* Main Content - Center */}
-          <div className="relative z-10 max-w-6xl mx-auto px-4 md:px-6 mt-6 md:mt-10 lg:mt-12">
-            <div className="backdrop-blur-sm bg-gray-900/30 border border-cyan-500/20 rounded-3xl p-12 md:p-14 lg:p-16 pb-16 md:pb-18 lg:pb-20 pt-8 md:pt-10 lg:pt-12 shadow-2xl min-h-[640px] md:min-h-[700px] lg:min-h-[760px] flex items-start">
+          <div className="relative z-10 max-w-6xl mx-auto px-4 md:px-6 mt-6 md:mt-10 lg:mt-12 w-full">
+            <div className="backdrop-blur-sm bg-gray-900/30 border border-cyan-500/20 rounded-3xl p-8 sm:p-10 md:p-12 lg:p-16 pb-12 sm:pb-14 md:pb-16 lg:pb-20 pt-6 sm:pt-8 md:pt-10 lg:pt-12 shadow-2xl min-h-[520px] sm:min-h-[580px] md:min-h-[640px] lg:min-h-[720px] flex items-start">
               <div className="text-center space-y-6 md:space-y-8 w-full">
                 {/* Pallotti Logo */}
                 <div className="flex flex-col items-center justify-center">
@@ -38,18 +38,18 @@ export default function Page() {
                 </div>
 
                 {/* Inaugural Ceremony Text */}
-                <h2 className="text-3xl md:text-4xl lg:text-5xl font-semibold font-poppins text-blue-200 tracking-wide">
+                <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-semibold font-poppins text-blue-200 tracking-wide">
                   CSI Students Branch Inaugural Ceremony
                 </h2>
 
                 {/* Description */}
-                <p className="text-gray-300 text-base md:text-lg lg:text-xl font-inter max-w-3xl mx-auto leading-relaxed">
+                <p className="text-gray-300 text-sm sm:text-base md:text-lg lg:text-xl font-inter max-w-3xl mx-auto leading-relaxed">
                   A celebration of technology, innovation, and academic excellence in the Department of Computer Science and Engineering
                 </p>
 
                 <div className="mx-auto h-px w-24 bg-gradient-to-r from-transparent via-cyan-400/60 to-transparent"></div>
 
-                <p className="text-gray-300 text-sm md:text-base font-inter max-w-3xl mx-auto">
+                <p className="text-gray-300 text-xs sm:text-sm md:text-base font-inter max-w-3xl mx-auto">
                   Join faculty, students, and guests for the CSI inauguration, keynote address, and the LLM workshop session.
                 </p>
 
@@ -73,15 +73,15 @@ export default function Page() {
 
       {/* PAGE 2 - Scrollable */}
       {step === 2 && (
-        <div className="relative min-h-screen py-12 md:py-16 lg:py-20 px-4 md:px-6">
-          <div className="w-full max-w-4xl mx-auto relative z-10">
+        <div className="relative min-h-screen py-12 md:py-14 lg:py-20 px-4 md:px-6">
+          <div className="w-full max-w-4xl md:max-w-5xl mx-auto relative z-10">
             {/* College Logo at Top */}
             {/* Main Invitation Card */}
             <div className="backdrop-blur-sm bg-gray-900/40 border border-cyan-500/30 rounded-3xl overflow-hidden shadow-2xl hover:border-cyan-500/50 transition-all duration-500 mb-12">
               {/* Animated Header Gradient */}
               <div className="h-1 bg-gradient-to-r from-cyan-500 via-blue-500 to-cyan-500"></div>
 
-              <div className="p-8 md:p-12 lg:p-16 space-y-12">
+              <div className="p-8 md:p-10 lg:p-16 space-y-12">
                 {/* Pallotti Logo */}
                 <div className="flex flex-col items-center justify-center">
                   <img
